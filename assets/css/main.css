@@ -86,9 +86,9 @@ input, select, textarea {
 		background: #fff;
 		font-family: 'Source Sans Pro', sans-serif;
 		font-size: 19pt;
-		font-weight: 400;
+		font-weight: 300;
 		line-height: 1.75em;
-		color: #000;
+		color: #6f6f6f;
 	}
 
 		body.is-preload *, body.is-preload *:before, body.is-preload *:after {
